@@ -15,7 +15,7 @@ Następne wersje aplikacja znajduje sama i proponuje ich instalację: Ustawienia
 
 ## Twoje dane
 
-Serwery, komputery i hasła wpisujesz sam i zostają w telefonie, a hasła są zaszyfrowane. Aplikacja łączy się tylko z tym, co w niej dodasz, i z GitHubem, żeby sprawdzić, czy jest nowa wersja.
+Serwery, komputery i hasła wpisujesz sam i zostają w telefonie, a hasła są zaszyfrowane. W internecie aplikacja łączy się tylko z tym, co w niej dodasz, i z GitHubem, żeby sprawdzić, czy jest nowa wersja.
 
 Intel AMT działa bez szyfrowania, więc używaj go w sieci domowej albo przez VPN.
 
